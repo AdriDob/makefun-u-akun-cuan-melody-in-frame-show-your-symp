@@ -1,0 +1,78 @@
+/* SYMPHONY capture — midnight navy & gold, matching symphony-opus.pages.dev */
+:root {
+  --bg: #0a1128;
+  --bg2: #0e1a3d;
+  --card: #111c42;
+  --line: #2a3a6e;
+  --gold: #d4af37;
+  --gold2: #f0d47a;
+  --text: #eef1ff;
+  --muted: #a9b4d8;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg); color: var(--text);
+  font-family: "Segoe UI", "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", "Hiragino Sans", sans-serif;
+  line-height: 1.55;
+  width: 1024px; height: 1024px; overflow: hidden;
+  display: flex; flex-direction: column;
+}
+a { color: var(--gold2); }
+header {
+  display: flex; align-items: center; gap: 14px;
+  padding: 16px 28px; background: rgba(10, 17, 40, 0.95);
+  border-bottom: 1px solid var(--line);
+}
+.logo { font-size: 24px; letter-spacing: 3px; color: var(--gold); font-weight: 700; text-decoration: none; }
+.spacer { flex: 1; }
+.acct {
+  font-size: 14px; color: var(--muted);
+  border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px;
+  font-variant-numeric: tabular-nums;
+}
+button {
+  background: var(--gold); color: #141414; border: 0; border-radius: 10px;
+  padding: 10px 18px; font-size: 15px; font-weight: 600; cursor: pointer;
+}
+button.ghost { background: transparent; color: var(--gold2); border: 1px solid var(--gold); }
+main { flex: 1; max-width: 980px; width: 100%; margin: 0 auto; padding: 26px 26px 0; }
+section {
+  background: var(--bg2); border: 1px solid var(--line); border-radius: 16px;
+  padding: 30px 32px;
+  height: 100%;
+  display: flex; flex-direction: column;
+}
+h2 { color: var(--gold); letter-spacing: 1px; margin: 0 0 16px; font-size: 30px; }
+h2::after {
+  content: ""; display: block; width: 72px; height: 3px; margin-top: 12px; border-radius: 2px;
+  background: linear-gradient(90deg, var(--gold), rgba(212, 175, 55, 0));
+}
+h3 { color: var(--gold2); }
+.muted { color: var(--muted); }
+.small { font-size: 14px; }
+.status { min-height: 22px; color: var(--gold2); font-size: 15px; }
+#walletStatus { margin: 0 0 12px; }
+.melodycard {
+  margin-top: 4px; background: var(--card);
+  border: 1px solid rgba(212, 175, 55, 0.55); border-radius: 14px;
+  padding: 26px 30px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(240, 212, 122, 0.08);
+}
+.melodycard h3 { margin: 0 0 10px; font-size: 27px; letter-spacing: 1.5px; }
+.melintro { color: var(--muted); font-size: 16px; margin: 0 0 16px; max-width: 920px; }
+.melodyno { color: var(--gold2); font-weight: 600; font-size: 27px; margin: 6px 0 14px; letter-spacing: 0.5px; }
+.melodynotesrow { margin: 0 0 18px; font-size: 18px; }
+.melodynotesrow .lbl { color: var(--muted); }
+.melodynotes { letter-spacing: 4px; font-size: 32px; color: var(--gold2); font-weight: 700; }
+.staff { margin: 0 0 18px; }
+.staff svg { display: block; width: 100%; height: auto; }
+.addrline { margin: 0 0 18px; }
+#melodyPlayBtn { font-size: 16px; padding: 12px 24px; }
+#latestMelodyRow { margin-top: auto; padding-top: 18px; }
+footer { padding: 0 28px 18px; }
+footer .inner {
+  max-width: 980px; margin: 0 auto; text-align: center;
+  color: var(--muted); font-size: 13px;
+  border-top: 1px solid var(--line); padding-top: 14px;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prelude — SYMPHONY ($OPUS)</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#">SYMPHONY</a>
+  <div class="spacer"></div>
+  <span class="acct">0xc1e079…680bc6</span>
+  <button id="connectBtn" type="button">Connect wallet</button>
+</header>
+<main>
+  <p class="status" id="walletStatus">Connected: 0xc1e079bf391a49bfeffba76071843c7e6a680bc6</p>
+  <section id="prelude">
+    <h2>Prelude — register free</h2>
+    <div id="melodyCard" class="melodycard">
+      <h3>Your Melody</h3>
+      <p class="melintro">Every wallet address carries its own melody — an 8-note phrase derived from the address itself, following a public recipe anyone can recompute (see the FAQ). It is an identity, not an asset: it grants no claim, bonus or value.</p>
+      <p class="melodyno">Melody No. 101</p>
+      <p class="melodynotesrow"><span class="lbl">Notes</span>: <strong class="melodynotes">E5 G4 A5 C5 E5 G5 A4 D5</strong></p>
+      <div class="staff" id="staff"></div>
+      <p class="small muted addrline">Prelude Pass #101 · holder kou4.ai · 0xc1e079…680bc6</p>
+      <p><button id="melodyPlayBtn" type="button">Play my melody</button> <span class="status" id="melodyStatus"></span></p>
+    </div>
+    <p id="latestMelodyRow">
+      <button id="latestMelodiesBtn" class="ghost" type="button">Play the latest melodies</button>
+      <span class="status" id="latestMelodyStatus"></span>
+    </p>
+  </section>
+</main>
+<footer>
+  <div class="inner">
+    <p>SYMPHONY ($OPUS) — Rhapsody No. 1 · BNB Chain</p>
+  </div>
+</footer>
+<script src="staff.js"></script>
+</body>
+</html>
